@@ -16,7 +16,7 @@ Xml格式	https://epg.112114.xyz/pp.xml
 https://epg.112114.xyz/pp.xml.gz
 Bing每日图片	https://epg.112114.xyz/bingimg
 
-【群主】疯子(zxcvbnm6363@qq.com) 2023/1/11 12:59:33
+
 HK	
 https://epg.pw/xmltv/epg_HK.xml
 
