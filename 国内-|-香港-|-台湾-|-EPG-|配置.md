@@ -15,3 +15,16 @@ Diyp & 百川	点击选择程序	接口：https://epg.112114.xyz/status
 Xml格式	https://epg.112114.xyz/pp.xml
 https://epg.112114.xyz/pp.xml.gz
 Bing每日图片	https://epg.112114.xyz/bingimg
+
+【群主】疯子(zxcvbnm6363@qq.com) 2023/1/11 12:59:33
+HK	
+https://epg.pw/xmltv/epg_HK.xml
+
+https://epg.pw/xmltv/epg_HK.xml.gz
+
+
+TW	
+https://epg.pw/xmltv/epg_TW.xml
+
+https://epg.pw/xmltv/epg_TW.xml.gz
+
